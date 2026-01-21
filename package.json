@@ -1,0 +1,39 @@
+{
+  "name": "html-pdf-node",
+  "version": "1.0.7",
+  "description": "Convert any html content or html page to PDF",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "mocha tests/*.js -R spec --ui bdd --timeout 5000"
+  },
+  "author": "mrafiqk",
+  "license": "ISC",
+  "dependencies": {
+    "bluebird": "^3.7.2",
+    "handlebars": "^4.7.8",
+    "inline-css": "^4.0.3",
+    "puppeteer": "^24.35.0"
+  },
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "mocha": "^11.3.0"
+  },
+  "keywords": [
+    "html",
+    "pdf",
+    "nodejs",
+    "puppeteer",
+    "handlebars"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrafiqk/html-pdf-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mrafiqk/html-pdf-node/issues"
+  },
+  "homepage": "https://github.com/mrafiqk/html-pdf-node#readme"
+}
